@@ -51,7 +51,7 @@ I run a homelab to learn and experiment with self-hosted services, networking an
 
 ## AI-Assisted Development
 
-Most of my code is written with AI. I focus on architecture, design decisions and reviewing the output, so I can move fast without losing track of how the system fits together.
+I use different AI tools as support across my projects. I focus on architecture, design decisions and reviewing the output, so I can move fast without losing track of how the system fits together.
 
 ![AI Coding](https://img.shields.io/badge/AI-Coding-8A2BE2?style=flat-square)
 ![OpenCode](https://img.shields.io/badge/OpenCode-000000?style=flat-square)
